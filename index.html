@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realtime Voice Changer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Realtime Voice Changer</h1>
+      <p>
+        Works directly in your browser (including Android Chrome). Tap
+        <strong>Start</strong>, allow microphone access, and pick a voice style.
+      </p>
+
+      <label for="voiceType">Voice filter</label>
+      <select id="voiceType">
+        <option value="normal">Normal</option>
+        <option value="robot">Robot</option>
+        <option value="deep">Deep</option>
+        <option value="chipmunk">Chipmunk</option>
+        <option value="telephone">Telephone</option>
+        <option value="echo">Echo</option>
+      </select>
+
+      <label for="mix">Effect intensity</label>
+      <input id="mix" type="range" min="0" max="100" value="60" />
+
+      <div class="buttons">
+        <button id="startBtn">Start</button>
+        <button id="stopBtn" disabled>Stop</button>
+      </div>
+
+      <p id="status" class="status">Idle.</p>
+      <p class="hint">
+        Tip: use headphones to avoid feedback loops if your phone speaker is loud.
+      </p>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
