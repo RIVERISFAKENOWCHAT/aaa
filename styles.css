@@ -1,0 +1,76 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #263246, #111722 60%);
+  color: #f3f6fd;
+}
+
+.card {
+  width: min(92vw, 440px);
+  padding: 1.25rem;
+  border-radius: 14px;
+  background: rgba(16, 22, 34, 0.88);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+label {
+  display: block;
+  margin: 1rem 0 0.4rem;
+  font-weight: 600;
+}
+
+select,
+input,
+button {
+  width: 100%;
+  font-size: 1rem;
+}
+
+select,
+input[type='range'] {
+  box-sizing: border-box;
+}
+
+.buttons {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.65rem 0.8rem;
+  background: #607dff;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 0.9rem;
+  font-weight: 600;
+  color: #a3d6ff;
+}
+
+.hint {
+  margin: 0.5rem 0 0;
+  color: #bfc8de;
+  font-size: 0.9rem;
+}
